@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>DW4_PC</string>
+	<key>CFBundleIconFile</key><string>dw4_pc.icns</string>
+	<key>CFBundleIdentifier</key><string>org.dw4pc.game.mac</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>DW4_PC</string>
+	<key>CFBundleDisplayName</key><string>Digimon World 4 PC</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>${DW4_PC_RELEASE}</string>
+	<key>CFBundleVersion</key><string>${DW4_PC_RELEASE}</string>
+	<key>LSMinimumSystemVersion</key><string>13.3</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.role-playing-games</string>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSLocalNetworkUsageDescription</key><string>To play with friends in a LAN game.</string>
+</dict>
+</plist>

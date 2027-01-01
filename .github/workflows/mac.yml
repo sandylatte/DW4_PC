@@ -1,0 +1,71 @@
+# Builds DW4_PC.app for macOS (Apple silicon and Intel) and runs the tests that need no game data. Publishes nothing:
+# the zip stays with the run. The app is signed for this machine only (ad hoc), so macOS asks before its first start.
+name: Mac
+
+on:
+  push:
+    branches: [mac-port]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mac-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Tests on Apple silicon
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: cmake -S . -B build/core -DCMAKE_BUILD_TYPE=Release -DDW4_BUILD_APP=OFF
+      - run: cmake --build build/core -j 4 -- -k
+      - run: ctest --test-dir build/core -j 3 --timeout 180 --output-on-failure
+
+  app:
+    name: DW4_PC.app
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: cmake -S . -B build/mac -DCMAKE_BUILD_TYPE=Release -DDW4_BUILD_APP=ON -DBUILD_TESTING=OFF "-DCMAKE_OSX_ARCHITECTURES=arm64;x86_64"
+      - run: cmake --build build/mac -j 4 --target dw4_game -- -k
+      # The drawing code on a Mac's OpenGL. Its result is only shown: a build machine's graphics are not a player's.
+      - name: Drawing check
+        continue-on-error: true
+        run: |
+          cmake --build build/mac -j 4 --target dw4_gl_start_tests
+          DW4_SHOW_WINDOW=1 build/mac/dw4_gl_start_tests
+      - name: Check and pack
+        run: |
+          set -euo pipefail
+          app=build/mac/DW4_PC.app
+          mkdir -p "$app/Contents/Resources/licenses"
+          cp LICENSE THIRD_PARTY_NOTICES.md "$app/Contents/Resources/licenses/"
+          cp licenses/*.txt "$app/Contents/Resources/licenses/"
+          cp build/mac/_deps/sdl3-src/LICENSE.txt "$app/Contents/Resources/licenses/SDL.txt"
+          cp build/mac/_deps/imgui_src-src/LICENSE.txt "$app/Contents/Resources/licenses/imgui.txt"
+          cp build/mac/_deps/stb_src-src/LICENSE "$app/Contents/Resources/licenses/stb.txt"
+          cp build/mac/_deps/zstd_src-src/LICENSE "$app/Contents/Resources/licenses/zstd.txt"
+          test -d "$app/Contents/Resources/lang"
+          plutil -lint "$app/Contents/Info.plist"
+          codesign --force --sign - "$app"
+          codesign --verify --strict "$app"
+          lipo -archs "$app/Contents/MacOS/DW4_PC"
+          otool -L "$app/Contents/MacOS/DW4_PC"
+          "$app/Contents/MacOS/DW4_PC" --help | head -3
+          mkdir out
+          ditto -c -k --keepParent "$app" out/DW4_PC-1.3.0-macos.zip
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: DW4_PC-macos
+          path: out/
+          if-no-files-found: error
+          retention-days: 14

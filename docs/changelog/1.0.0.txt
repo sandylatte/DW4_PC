@@ -1,0 +1,17 @@
+Changelog (29.12.2026) - DW4_PC 1.0.0
+
+The first release of this fork, with everything from DW4_PC 0.5.0. It plays offline, on one PC and over LAN. It does not
+connect to the online server.
+
+## New
+* A quest that rewards a new Digimon gives one to every player, not only player 1. Each gets the form for their own
+  Rookie with the most EXP.
+* LAN games keep the progress, saves and gear sets of all four players. Slot A is the host's save, slot B a guest's own.
+* The game finds the disc image in its own folder without asking.
+* The game updates itself from this fork's releases.
+
+## Good to know
+* Every machine of a LAN game needs this release (LAN version 1054).
+* Save in the save room before you leave a LAN game: your save goes back to your own file when you leave.
+* Kuzuhamon Maid Mode looks like Agumon here: her model is not part of this release.
+* To install, extract the zip over your old folder. Saves and settings stay.

@@ -1,0 +1,17 @@
+Changelog (29.12.2026) - DW4_PC 1.1.0
+
+## New
+* Turn in place: the right stick turns your Digimon without a step. On the keyboard hold Left Ctrl with the walking keys.
+* Everybody's own menu: with several players on one PC, START opens your menu in your part of the screen. The game stays
+  paused until the last menu closes.
+* The Shop Keeper beside the Outside World Gate has every shop and service of the lobby in one list, and a second Save
+  Keeper stands next to him.
+* Enemies show an HP bar once they are hurt, guns have a laser sight, and the EXP to the next level shows everywhere.
+
+## Changed
+* Levels up to 16 need 25 % less EXP, and all skills rise faster up to 10.
+* Every standing player of a party gets the same EXP for a defeated enemy.
+
+## Good to know
+* Every machine of a LAN game needs this release (LAN version 1055).
+* Shops still serve one player at a time.

@@ -1,0 +1,29 @@
+* text=auto
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.ps1 text eol=crlf
+# Unified diff context lines use a significant single-space prefix.
+*.patch text eol=lf whitespace=-blank-at-eol
+# Android (docs/ANDROID.md): the Gradle wrapper scripts keep their platform's line ends.
+/android/gradlew text eol=lf
+/android/*.sh text eol=lf
+/android/*.bat text eol=crlf
+/android/*.cmd text eol=crlf
+/tools/android/*.sh text eol=lf
+# The console menu's checks (docs/CONSOLE_MENU.md): bash and the game's script readers take them with LF.
+/tools/menu/** text eol=lf
+# The release pipeline's Git Bash wrapper (docs/RELEASE.md).
+/scripts/*.sh text eol=lf
+# The shipped fan translation (docs/L10N.md 2): the same bytes in every checkout (the packages check them).
+/data/lang/*/game.tsv text eol=lf
+# The PAL import map (docs/L10N_PS2.md 8): the same bytes in every checkout (the packages check them).
+/data/lang/pal_map.tsv text eol=lf
+# The files shared with the online server (data/online, docs/DEVELOPMENT.md "The contract with the server") and the release
+# notes: the same bytes in every checkout, because contract.sha256 and the server's pin.txt name their SHA-256.
+/data/online/* text eol=lf
+/docs/changelog/*.txt text eol=lf
+# The program's icon (tools/icon/make_icon.py writes it): bytes, never text.
+*.ico binary

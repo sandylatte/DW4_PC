@@ -1,0 +1,79 @@
+Changelog (27.12.2026) - DW4_PC 0.4.0
+
+Update before playing online or on LAN. This release uses game 0.57.0, online protocol 63 and LAN version 53.
+Everyone in a LAN game needs 0.4.0. Your existing saves still load.
+
+## New
+* Up to four online characters. At launch you keep playing with one character as before. We plan to open the other
+  three boxes after a day or two of stable play. When they open, choose Your characters on the online screen in F1
+  or the controller menu to play, create or erase a character. You have 30 days to bring back an erased character.
+  Each Digimon has its own form, level, items, bank, Bits and story. Friends, party, achievements and quests stay
+  with your account.
+* Gestures. Hold D-pad Up (keyboard: B), tilt the right stick or move the mouse, and let go: your Digimon waves,
+  dances, spins and more, twelve in all, four of them in the lobby only. Everybody where you are sees it, online, in LAN
+  games and at the same screen. The wheel's eight places, its button and its key are yours to choose in F1 > Gestures,
+  online the chat knows them too (/wave, /dance), and the second screen has them as large buttons.
+* Kuzuhamon Maid Mode offline and on LAN. A character that has finished the story on Normal finds her at the Digi-Lab, also
+  in saves finished before this update. The save still works on a GameCube and in older versions; her progress waits in
+  the file.
+* Best times. The results after a boss now tell you when you beat your best time and by how much, and F1 > Achievements >
+  Results lists your best times on this device for each dungeon, difficulty and number of players.
+* Online the results after a boss show everybody's numbers from their own game: the table is the same for the whole group,
+  also when you were on different floors.
+* Charged attacks deal 25% more damage. Turn a little while attacking or blocking and move slowly while charging.
+  Buffs let you act sooner. Aim help is a personal choice. The old best times have their own list.
+* Offline and on LAN, Gear per Digimon can restore equipment from your bag and bank when you change form.
+  Each weapon can have its own first Mod. Found equipment can go to the bank when the bag is full.
+* Press D-pad Down at an open Security Hole for Sell, Item Bank or Bits. Change form only in the lobby
+  using the Digi-Lab or the travel window.
+* In fast menus, hold a direction for half a second to scroll. Release and press again to wrap at the end.
+* Easy special attacks adds a shield dash with guard, a direction and attack. Spin attacks keep their original input.
+* Sort the bank and select all Bits with one button. Store Bits when leaving the lobby and take them back on return.
+* Choose whether emergency healing tries a disk or a technique first.
+* MP Techniques lists your current skill and its limit at your level. N is the chance to gain a point on a normal hit,
+  C on a critical hit. On the second screen, Status shows Blast, Heal and Force while you play. Turn these details
+  on or off under F1 > Settings > HUD.
+* Item lists and drops show Mod slots, upgrades and sale prices where known. Unidentified items keep their secrets.
+  You can show the remaining seconds of buffs and other effects for yourself and for other players separately.
+* With fast menus, press X to mark or unmark a favorite at the bank or when selling. Press Y to sort the bank.
+  Equipped items come first, then favorites. When moving Bits or donating, Y selects the maximum or clears it.
+* The website adds leaderboards for total levels, total MP skills, current Bits and bosses defeated. The first
+  three are per character. Bosses count for your account. The Bits earned board will open later, after enough play.
+
+## Combat and controls
+* Hits that restore less than one HP or MP now add up. Small hits with Dread Ram can restore MP over time.
+  You can move the quick menu cursor during recovery. The next technique or item still has to wait.
+* Press Right in the technique quick menu or bind Cast buffs. It casts missing buffs and renews those with less
+  than half their time left, one at a time, at the usual MP cost. Hold Rapid attack to repeat attacks.
+* Aim help works with guns, cutters and bombs. It leaves closer breakable objects in the way and stays off in NumeNume River.
+* Each weapon keeps its own first PWR medal. The other four slots are shared. A medal saved for a different weapon
+  is protected from sale. Your equipped gear still counts towards the 36 items in your bag.
+* Fast menus shorten window transitions and remove extra confirmations when selling and changing form.
+  Choose Everywhere to use your controller's confirm and back buttons in the original menus too.
+* You can skip the digivolution movie or confirm normal area exits automatically. This leaves group invitations
+  alone. Automatic exits wait three seconds and let you step off the arrival point first.
+
+## Changed
+* Press START and choose Options. Use Left and Right for the seven pages in the original folder window.
+  Use A and X to adjust a setting. At the title, More options lets you change the menu speed, global map and
+  main volume. The in-game menus and F1 use the same settings.
+* On PC, F1 > Settings now shows one page at a time. Choose Play for combat, menus, area changes and the
+  digivolution film. In the console menu choose General > Play.
+  Online, everyone uses the new fight rules, fast menus, Security Hole services, digivolving in the lobby
+  and automatic banking when the bag is full. Changing presets online keeps your offline choices for those rules.
+* Online, use START to pause while alone on your map. Opening F1 or switching windows keeps a network game
+  running. Frame limits below 30 fps apply only offline.
+* Online there is no randomizer for now: the switch under Online > Settings is gone, and the dungeons and enemies are the
+  original's for everybody. With several characters it belongs to one of them: a later version offers it when you make a new
+  Digimon, and it then stays with that Digimon. Offline and LAN games keep the randomizer as it was.
+* In the four towns the other players stand relaxed, as your own Digimon does. Until now they stood ready to fight.
+
+## Good to know
+* You can play one character at a time, also on two devices: the one you start last goes on, and the other game says why
+  it ends. To change characters, go offline first.
+* Online, Kuzuhamon Maid Mode belongs to your account: every character can play her once she is unlocked. Her level, EXP,
+  skills and boosts are each character's own. Offline she belongs to each save by itself. She has no gestures.
+* A gesture is a picture only. It protects nobody, and walking, fighting or talking ends it.
+* A save of another box that did not reach the server before goes up at your next Play, whichever character you start.
+* Keep 0.4.0 to load new save states. Regular memory card saves are separate. Older online clients know only
+  the first character and cannot join the updated game.

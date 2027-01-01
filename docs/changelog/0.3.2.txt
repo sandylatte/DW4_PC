@@ -1,0 +1,94 @@
+Changelog (26.12.2026) - DW4_PC 0.3.2
+
+This update is required for online and LAN play: everybody you play with needs 0.3.2 too. Older versions still work
+offline. The game's own version is 0.56.1, with online protocol 61 and LAN version 51. The fast travel and every new
+picture on the game screen are on at first, and each can be switched off (Settings in F1, General and Display in the
+controller menu).
+
+## New
+* Kuzuhamon Maid Mode is now for every player who has finished the story on Normal. It has to be online, but it does
+  not matter when: you find her at the Digi-Lab from your next Play on. She starts at level 1 with EXP, skills and
+  boosts of her own.
+* Results after a boss: a panel at the top shows how long the dungeon took and, for every player, the damage, the
+  enemies defeated and the best hit. The best number of each column is gold. It goes away by itself, and the game
+  goes on below it. F1 > Achievements > Results keeps every panel until you close the game.
+* The Digimon Lexicon: every kind of enemy you meet gets an entry, 34 in all, bosses among them. It shows the enemy
+  in 3D with the original's own description in your game language, where you have met it, how many you defeated, how
+  many of those wore a crown, and for a boss how often you won. It has a page of its own in F1, in the controller
+  menu and on the website, where only you can see it.
+* Fast travel in the lobby: tap D-pad Down for a list of the keepers, shops, gates and quest givers of all three
+  areas. Choose one and you are there. Online, its page Players brings you to friends in your area of the lobby and
+  to party members in all three. It is not available in LAN games.
+* Weapons in 3D: beside every list with weapons a panel shows the selected one, slowly turning, with its name: in the
+  Device Folder, at the Weapon Slot (also in the Digi-Lab), in the bank, in the shops, at the Appraisal Keeper, for a
+  weapon upgrade and for what a loot box held. Weapon preview in the settings can show your Digimon with it.
+* Kuzuhamon Maid Mode counts for the achievements: as one of eight forms, as one of four forms at level 100, and with
+  her level and weapon skills. The two achievements for all sixteen forms do not need her.
+
+## More on the game screen
+* A charge bar beside your portrait shows how far a held attack is charged.
+* After you switch weapons, a small window shows your three weapons with their elements for a moment, and how many
+  Mod pockets the one in your hand opens.
+* New icons in the status window, the shops and the keepers' windows: one for each stat, for BITS and for the type
+  of a weapon.
+* Your own value now stands next to an item's requirement, in orange when it is too low.
+* Online, arrows at the edge of the picture point to team mates outside of it.
+
+## Good to know
+* Results: if you joined later, the panel says so and counts from then on. A dash stands where this game did not see
+  all of a player's run.
+* Lexicon: kinds you have not met stay "???", and only their area is named. The bosses you have already defeated are
+  in it from the start. Your earlier defeats of other enemies stand as one number at the end of the list, because
+  nobody wrote down their kind.
+* If a crash or a lost connection ended your last online game, Kuzuhamon Maid Mode comes one Play later, and the chat
+  says so: what that game had not saved yet goes first.
+* Fast travel: places your story has not opened yet are not listed. In local co-op everybody travels along.
+* An unidentified weapon stays a secret until it is appraised.
+* A save state made in a part of the lobby where you pressed D-pad Down, or into which you came by fast travel, needs
+  0.3.2. Other save states of 0.3.2 also load in 0.3.1, but may play out differently there, because it lacks the repairs
+  below. Those of 0.3.1 load here as they were.
+
+## Repaired
+* The last boss, first form: the three mechas it calls with its saucer now walk to the saucer and merge there.
+* The slower attacks from Sand Labyrinth and Ancient Ruins end when you leave the area. Until now they stayed
+  until you restarted the game. The values of a Resist spell end with the area too.
+* The status icons of enemies no longer stay in the air when a wave of enemies leaves, and your own icons show again.
+* Online, friends without a quest now always meet in a stage. Until now the dungeon one of you had been in last could
+  keep you apart, with the notice "is on another quest".
+* The list at the lobby gate shows a friend whom a quest keeps apart, with the quest's name, and Go to says "on a later
+  floor" when that is the reason.
+* After a visit to a friend your lobby gate still knows your own last place, and your own dungeon is as you left it.
+* Once you have all three IDs of the Venom Jungle, a notice says who opens the way to the Dread Note.
+* The switches that players hold down together, in front of a gate or a dungeon door: when a player leaves, online or
+  on LAN, their switch now turns on by itself, so the others can open the way. Until now it stayed shut. At the gates a
+  notice says when the switches have no power yet, why, and how many players have to stand on them at the same time.
+* Crowned enemies show their crown again, as in the original: a small crown beside them, in the colour of their rank.
+* Mummymon climbs out of the ground when it appears. Before, you saw only its hands and feet, and then the body
+  popped up.
+* What enemies drop behind the barriers around the power-up pots now lands in front of the barrier, where you can reach
+  it. The original leaves it behind the barrier.
+* 25 hammers and axes (the mauls) now name the skill they really use: Blunt instead of Bash. They always trained Blunt.
+* The disk shop says "The disk folder is full" instead of "if full", and a trade in a quest dungeon says "Your Device
+  Folder" instead of "You're".
+* The chat's on-screen keyboard in F1 closes for good. With a controller it opened again each time you closed it, and it
+  could come back the next time you opened F1.
+* In the Chat tab of the panels over the game, Enter sends your line and gives the keys back to the game.
+* Online, quick presses no longer get lost when the input delay changes or the last other player leaves your stage,
+  and after a short stop of your game a press no longer counts twice.
+* After a lost connection the game goes on in more places where it used to stand still, also while you join a friend.
+  When the server no longer lets you back in, the game says so instead of trying again and again.
+* A save that did not reach the server before you closed the game no longer replaces a reward you got in the meantime,
+  and it is no longer set aside when Kuzuhamon Maid Mode is unlocked for you.
+* The online menu shows your Digimon by its name, and Kuzuhamon Maid Mode with her own name and level.
+* A game without her model (one you built yourself) no longer turns you away online: she then looks like Agumon.
+* Import a save refuses a box with her before anything is changed, because she can only be played online. The other
+  boxes of the same file can still be imported.
+* The level achievements count the highest level of any of your forms, not only of the one you play.
+* The achievements call four bosses by the names the original uses: Apokarimon, MaloMyotismon, Scorpiomon and
+  ShogunGekomon. What you have unlocked stays unlocked.
+* The side quests Undead Yard and Trader Hall count for the achievements when you go back to town with the goal
+  reached, no longer as soon as you enter or trade.
+
+## Website
+* Profiles show Kuzuhamon Maid Mode as the seventeenth form, and how many kinds the player has met in the Lexicon.
+* The privacy page has changed: it says what the server keeps about online play, for how long and who sees it.

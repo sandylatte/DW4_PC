@@ -1,0 +1,10 @@
+Changelog (30.12.2026) - DW4_PC 1.1.1
+
+## New
+* Updates install before the game starts: a window shows the download, then the game opens again by itself, up to date.
+  "Play without updating" skips it once.
+* The title screen and the F1 menu show the version of the game.
+
+## Good to know
+* Coming from 1.1.0, open and close the game once more to get this version. The new way works from here on.
+* 1.1.0 and 1.1.1 can play together over LAN.

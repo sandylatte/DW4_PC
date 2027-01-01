@@ -1,0 +1,95 @@
+# Builds and publishes a release of this fork (docs/PUBLISHING.md): the Windows zip, built from the public code, with a
+# signed record of where it comes from. The text of the release is docs/changelog/<release>.txt.
+#
+# A tag v<release> publishes. Started by hand on a branch, it only builds and tests; the files stay with the run.
+# The original project's own releases (Android, online play) are made another way: docs/RELEASE.md.
+name: Release
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  # The tests without game data on three machines, the zip on a fourth, at the same time. Nothing is published unless
+  # all four are done.
+  tests:
+    name: Tests ${{ matrix.part }} of 3
+    strategy:
+      matrix:
+        part: [1, 2, 3]
+    runs-on: windows-2025
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Tests without game data
+        shell: powershell
+        env:
+          PART: ${{ matrix.part }}
+        run: ./scripts/github_build.ps1 -Part tests -Shard "$env:PART/3" -NoPins -Output build/github/out
+
+  windows:
+    name: Windows zip
+    runs-on: windows-2025
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: The zip
+        shell: powershell
+        run: ./scripts/github_build.ps1 -Part package -NoPins -Repository $env:GITHUB_REPOSITORY -Output build/github/out
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: windows
+          path: build/github/out/
+          if-no-files-found: error
+          retention-days: 14
+
+  # The only job with rights to write, and it runs no code of the repository.
+  publish:
+    name: Publish the release
+    if: github.ref_type == 'tag'
+    needs: [tests, windows]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write # the release
+      id-token: write # who signs the record: this workflow
+      attestations: write # the record itself
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: files
+          merge-multiple: true
+      - name: Record where the zip comes from
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: files/*-windows-x64.zip
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "::error::There is a release for $TAG already. A published release stays: raise DW4_PC_RELEASE."
+            exit 1
+          fi
+          { cat files/NOTES.txt; printf '\nBuilt by GitHub from commit %s: %s\n' "$GITHUB_SHA" "$RUN"; } > notes.txt
+          rm files/NOTES.txt
+          gh release create "$TAG" files/* --latest --verify-tag --title "DW4_PC ${TAG#v}" --notes-file notes.txt

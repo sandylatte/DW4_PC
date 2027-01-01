@@ -1,0 +1,15 @@
+Changelog (30.12.2026) - DW4_PC 1.3.0
+
+## New
+* The Platinum Vault, a dungeon of its own: speak to Agumon beside the Shop Keeper in the Terminal Area. Everybody has
+  to be level 10. PlatinumSukamon guard it and KingSukamon waits at its end, on Normal, Hard and Very Hard.
+* Beat the King and every player gets a special weapon, Core or Board, a different one for each: a high +N
+  and, on weapons and Cores, 3 to 5 Mods.
+
+## Changed
+* A dungeon floor shows no map until you have read its map recorder.
+* A find still goes to everybody, but each player's copy has a +N and Mods of its own, at the original's odds.
+
+## Good to know
+* The Platinum Vault uses the rooms of Cliff Dungeon B3. Your story progress there stays as it is.
+* Every machine of a LAN game needs this release (LAN version 1057).

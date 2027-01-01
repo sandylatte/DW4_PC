@@ -1,0 +1,55 @@
+Changelog (28.12.2026) - DW4_PC 0.5.0
+
+Update before playing online or on LAN. This release uses game 0.58.0, online protocol 64 and LAN version 54.
+Everyone in a LAN game needs 0.5.0. Your existing online characters keep playing the normal game.
+
+## New
+* Randomizer Digimon. Choose an empty box under Online > Your characters and pick Normal, Randomizer Light or
+  Randomizer Full. Light gives each place its own loot, changes the enemies in each wave and gives you three
+  starting weapons of different styles. Full also shuffles the dungeon entrances within each area.
+  Go offline to choose a different character.
+* A purple R beside a name marks a Randomizer Digimon. You can play with friends in any mode. The host sets
+  the rules for the visit. Read them before joining a Randomizer game and choose Back or Join. The game remembers
+  your answer for that host and character until you leave the server. You keep what you find. Your own story
+  waits for you at home.
+* Discord booster looks. Choose a star or an egg in one of six colours under Account > Look on the website.
+  Choose a ring or a trail and an optional arrival effect in the lobby. Give your profile a frame, a background
+  and a favourite Digimon. Turn off Looks of other players in the chat settings to hide their effects.
+* Three more online gestures for boosters. Add Show-off, Power Up and Big Finish to your wheel or type
+  /showoff, /powerup and /bigfinish in chat. Kuzuhamon Maid Mode still has no gestures.
+* For admins, /spawn can bring in enemies from other areas, including eight guest bosses and Imperialdramon.
+  One guest boss can fight at a time. Summoned enemies give EXP and skill points without drops, Bits or quest
+  progress. You can hit a summoned Imperialdramon from below. The original boss encounters stay the same.
+* Auto Equip. Press Z in the Device Folder to preview equipment from your bag. Press Z again for Mods,
+  A to apply or B to cancel. Favorites come first. The three strongest usable weapons can be of the same
+  type. Auto Equip also picks a Core and Board and fills free Mod slots. It leaves the bank alone.
+
+## Changed
+* Undead Yard counts the team's kills online. Everyone who took the quest on the same difficulty can
+  turn it in at their own Digi-Elf. The usual score and time requirements still apply.
+* With the new fight rules, you can open, close and switch the disk and technique panels during recovery.
+  The next use still has to wait. Press again when ready.
+* Item names have the full line again in the Device Folder, bank, shops and on the ground. The selected
+  item's sell price appears in its description where it fits. You can turn it off under Display > Sell price.
+* Aim help for pistols picks up nearby enemies farther to the side and adjusts for height on slopes.
+  Enemies straight ahead take priority. When a pistol shot reaches an enemy up close, it has at least a 90% chance to hit.
+  The bonus fades between 12 and 30 units. Better odds stay the same.
+* A guest playing at a lower level can finish weak enemies in one hit when the host can do so with a regular
+  weapon attack in the same area. The guest still needs enough damage. Bosses keep the 60% limit.
+* Light and Full are also available offline. You can choose the settings separately there. On LAN everyone
+  plays with the host's settings.
+* Story times and achievements have separate Standard and Randomizer lists. If your Digimon or the host's game
+  uses the Randomizer, your result goes to the Randomizer list. Earlier Randomizer results appear under
+  "Randomizer before 0.5.0". You earn the points for an achievement once across all three lists.
+* Enemies from other areas stay active farther away on the boat and the train. Two Mecha Rogues and Pharaohmon
+  use a regular enemy entrance when they visit another stage.
+
+## Good to know
+* The server chooses the roll for a new Randomizer Digimon. You cannot change the mode later. Giving back
+  an unsaved box keeps its roll for 24 hours. Trading on the website needs two Normal characters.
+* Boost rewards stay the same. You get 5,000 Bits per UTC day while boosting and 200 X-Data once when you
+  link Discord with an active boost. Looks and extra gestures last 72 hours after the last confirmed boost.
+  Unlinking ends them immediately. Use Check now on the website to refresh your boost status.
+* Older offline characters keep their original rules. If you load a new offline Randomizer character in an older game,
+  enemies and entrances keep your chosen settings, but loot goes back to the original tables.
+* Keep 0.5.0 to load new save states. Regular memory card saves are separate.

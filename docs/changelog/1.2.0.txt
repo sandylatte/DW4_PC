@@ -1,0 +1,19 @@
+Changelog (30.12.2026) - DW4_PC 1.2.0
+
+## New
+* Everything found is for everybody: Bits, X-Data, status ups, disks and equipment one player picks up go to every
+  player of the party, on one PC and over LAN. With a full folder your copy goes to your bank.
+* Heal & Save at the Security Holes: for one Gate Disk everybody gets full HP and MP and the save room opens. Leaving it
+  brings you back to the same place.
+* LAN: all players have their own camera and walk freely in the area. Arrows point to the others. You still leave an
+  area together.
+* LAN: fast travel in the lobby (D-pad Down). Inside an area only you travel; into another one everybody goes.
+* "The game is paused." stands on the screen while another player has a menu open.
+* The weapon window shows your Tech Lv with the weapon in hand and its element.
+* A launcher opens before the game: these notes, the update's progress and a Start Game button.
+
+## Changed
+* The Shop Keeper beside the Outside World Gate also has Item Storage and the Bit Bank, always open.
+
+## Good to know
+* Every machine of a LAN game needs this release (LAN version 1056).
